@@ -1,0 +1,111 @@
+
+/* 1. Body styling */
+body {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.5;
+    background-color: beige;
+    color: #333333;
+    margin: 20px;
+}
+
+/* 2. Header styling */
+#site-header {
+    background-color: rgb(45, 65, 85);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* 3. Main heading */
+h1 {
+    font-size: 3rem;
+    letter-spacing: 3px;
+}
+
+/* 4. Section headings */
+h2 {
+    text-align: right;
+    color: #365C4A;
+    text-decoration-line: underline;
+    text-decoration-style: dotted;
+}
+
+/* 5. Common book card styling */
+.book-card {
+    width: 30%;
+    height: 200px;
+    box-sizing: border-box;
+    display: inline-block;
+    vertical-align: top;
+    border: 3px dashed #888888;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 10px;
+}
+
+/* 6. Different book box colours */
+.book-card:nth-of-type(1) {
+    background-color: #EAF2F8;
+}
+
+.book-card:nth-of-type(2) {
+    background-color: #F8ECEC;
+}
+
+.book-card:nth-of-type(3) {
+    background-color: #EAF2E8;
+}
+
+/* 7. Book names */
+.book-card h3 {
+    color: #365C4A;
+}
+
+/* 8. Book prices using HSL */
+.book-card b {
+    color: hsl(35, 60%, 35%);
+}
+
+/* 9. Contact list */
+ul {
+    list-style-type: square;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* 10. Contact icons */
+li i {
+    color: #365C4A;
+    margin-right: 8px;
+}
+
+/* 11. Buttons */
+button {
+    padding: 1em 2em;
+    border: 1px solid #2D4155;
+    border-radius: 6px;
+    background-color: #2D4155;
+    color: white;
+    margin: 10px;
+    cursor: pointer;
+}
+
+/* 12. Button hover effect */
+button:hover {
+    background-color: #D6B77A;
+    color: #333333;
+}
+
+/* 13. Footer */
+footer {
+    background-color: #2D4155;
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    border-radius: 6px;
+}
